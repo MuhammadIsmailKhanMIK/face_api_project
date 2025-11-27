@@ -1,0 +1,11 @@
+streamlit
+face_recognition
+opencv-python
+numpy
+Pillow
+Flask
+requests
+Django
+djangorestframework
+django-cors-headers
+django-browser-reload
